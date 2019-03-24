@@ -1,6 +1,6 @@
 # Level 1: The first test
 
-[[Level list](Level_List.md)] [[Next Level](Level_2.md)]
+[[Level list](Level-List)] [[Next Level](Level-2)]
 
 ## Story
 
@@ -92,4 +92,4 @@ These are the business rules which are logically applied in this order:
 - When you run out of moves, you lose the game, the returned perceptions will contain a `Death`
 - When the game ends, the number of moves left comprise your score
 
-[[Level list](Level_List.md)] [[Next Level](Level_2.md)]
+[[Level list](Level-List)] [[Next Level](Level-2)]

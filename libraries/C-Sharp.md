@@ -16,9 +16,9 @@ You should now have to new dependencies in your project:
 - `WhampsChallenge.Library`
 - `WhampsChallenge.Shared`
 
-![Sample of adding the library via NuGet](images/C-Sharp-NuGet.PNG)
+![Sample of adding the library via NuGet](C-Sharp-NuGet.PNG)
 
-![The relevant references added by NuGet](images/C-Sharp-References.PNG)
+![The relevant references added by NuGet](C-Sharp-References.PNG)
 
 ## 3) Create your player logic ("agent") for each level
 

@@ -1,6 +1,6 @@
 # Level 2: It's getting dangerous
 
-[[Previous Level](Level_1.md)] [[Level list](Level_List.md)] [[Next Level](Level_3.md)]
+[[Previous Level](Level-1)] [[Level list](Level-List)] [[Next Level](Level-3)]
 
 ## Story
 
@@ -98,4 +98,4 @@ These are the business rules which are logically applied in this order:
 - When you run out of moves, *you lose the game with a score of 0*, the returned perceptions will contain a `Death`
 - *When you step on one of the traps, you lose the game with a score of -1, the returned perceptions will contain a `Death`*
 
-[[Previous Level](Level_1.md)] [[Level list](Level_List.md)] [[Next Level](Level_3.md)]
+[[Previous Level](Level-1)] [[Level list](Level-List)] [[Next Level](Level-3)]

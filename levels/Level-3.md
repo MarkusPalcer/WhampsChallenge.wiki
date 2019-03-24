@@ -1,6 +1,6 @@
 # Level 3: Meet the Whamps
 
-[[Previous Level](Level_2.md)] [[Level list](Level_List.md)] 
+[[Previous Level](Level-2)] [[Level list](Level-List)] 
 
 ## Story
 
@@ -115,4 +115,4 @@ These are the business rules which are logically applied in this order:
 - When you step on one of the traps *or on the Whamps*, you lose the game with a score of -1, the returned perceptions will contain a `Death`
 
 
-[[Previous Level](Level_2.md)] [[Level list](Level_List.md)] 
+[[Previous Level](Level-2)] [[Level list](Level-List)] 

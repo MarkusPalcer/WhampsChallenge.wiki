@@ -6,4 +6,4 @@ For now only a few languages are supported, but more language specific libraries
 
 Here is a list of supported languages so far:
 
-- [C#](C-Sharp.md)
+- [C#](C-Sharp)
