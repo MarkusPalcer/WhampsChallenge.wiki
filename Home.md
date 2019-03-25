@@ -27,6 +27,6 @@ Should you find bugs, don't hesitate to file a bug report in the issues. Just re
 
 ## Feature requests
 
-Just drop feature requests in the GitHub issues, so they don't get forgotten. As communication is important to me, do it also if you want to just add the feature yourself. Vou can of course already prepare the branch/fork/PR), but I'd like a bit of personal communication instead of impersonally just adding some code.
+Just drop feature requests in the GitHub issues, so they don't get forgotten. As communication is important to me, do it also if you want to just add the feature yourself. You can of course already prepare the branch/fork/PR, but I'd like a bit of personal communication instead of impersonally just adding some code.
 
 Don't be afraid, I won't bite `=^.^=`
