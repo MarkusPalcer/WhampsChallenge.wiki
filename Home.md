@@ -5,7 +5,7 @@ This wiki will (hopefully) provide you with all the information you need to part
 ## Participating
 
 You want to participate in the challenge? That's pretty easy: Pick your favourite (supported) language and read the [Getting Ready](Getting-Ready) page. \
-After that you can read the level descriptions starting with [Level 1](Level-1).
+After that you can read the [level descriptions](Level-List) starting with [Level 1](Level-1).
 Note that there might be level descriptions for levels not yet implemented as the they are written before implementing the levels.
 
 In order to be part of the actual contest (comparison between different implementations) you have to clear a set goal for the level, which usually is to be better than the sample implementation in some way in at least two seeds. \
@@ -14,12 +14,8 @@ It is not mandatory to participate in all levels, you can even skip levels if yo
 
 ## Contributing
 
-If you want to contribute to the challenge, you can freely adopt a language to create a library (and the corresponding Getting Ready-page in this wiki) for.
+If you want to contribute to the challenge, you can freely adopt a language to create a library (and the corresponding page for the language in this wiki) for.
 As I believe in communication, just contact me to get started.
-
-## Developer's Blog
-
-You can either start reading the blog by going to the [Post overview](Posts), or reading from the first post, or take a look at the [index of topics](Index).
 
 ## Bugs
 

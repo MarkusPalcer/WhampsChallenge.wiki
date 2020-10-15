@@ -4,11 +4,9 @@ Participating using the C#-Library is probably easiest as the rest of the logic 
 
 In order to create a contest entry using C#, just follow these steps:
 
-## 1) Create a library project
+## 1) Create new console executable project
 
-Create a project in Visual Studio targeting either the .NET-Framework (best 4.7.2 as the runner uses this) or .NET Standard.
-
-![Sample of a new library](images/C-Sharp-NewProject.PNG)
+Create a project in Visual Studio which will compile into a console executable
 
 ## 2) Add NuGet packages
 Add the package `WhampsChallenge.Library` to your project via NuGet.\
@@ -30,9 +28,25 @@ Start your actions when the `IAgent.Run()` method is called and you're good to g
 For a sample look at this [Agent](https://github.com/MarkusPalcer/WhampsChallenge/blob/master/Samples/CSharp/WhampsChallenge.SampleContestants/Level1.cs) from the samples.
 
 ## 4) Create a class that inherits `IContestEntry`
+
 This class will be used to determine which agent should be used for which level. If the interface of two levels is the same, you could in theory use the same agent again as the communication between library and engine is done in JSON. This is not recommended though.
 
 For a sample look at this [File](https://github.com/MarkusPalcer/WhampsChallenge/blob/master/Samples/CSharp/WhampsChallenge.SampleContestants/ContestEntry.cs) from the samples.
+
+## 5) Bootstrap your application
+
+In the main method of your application, create a `Bootstrapper` and run it.
+The `Bootstrapper` class will take care of the communication protocol for you and run an agent once the game host wants it to run.
+
+In order to create the `Bootstrapper` you will need to supply an instance of your `IContestEntry` implementation as well as an implementation of `ICommunicator`.\
+To create the latter, use the static methods of the `Communicator` class. Here's a list of available `ICommunicator` implementations:
+
+- Communication through STDIN and STDOUT\
+  Use the result of `Communicator.FromConsole`. This is the most anticipated way of communication
+- Communication through arbitrary input and output `Stream`s/`TextReader`s
+  Use the result of one of the `Communicator.Create` overloads which take a combination of `Stream` and `TextReader` to specify input and output.
+
+For a sample look at this [File](https://github.com/MarkusPalcer/WhampsChallenge/blob/master/Samples/WhampsChallenge.SampleContestantPipeExecutable/Program.cs)
 
 # Getting dependencies
 
